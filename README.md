@@ -1,18 +1,18 @@
-# Autonómne speleo RSS cez GitHub Actions
+# Boone – speleo novinky
 
-Tento balík patrí do repozitára `dankez/speleo-rss`.
+Informatívne speleologické novinky v slovenčine pre týždenný súhrn.
 
-## Ako to funguje
-1. Muse pripraví nové položky do `rss-items.json`.
-2. GitHub Actions spustí `generate_rss.py`.
-3. Actions zapíše `boone-speleo-novinky.xml` späť do repozitára.
-4. GitHub Pages zverejní RSS bez ďalšieho schvaľovania.
+## RSS reader
+Pekné zobrazenie ako v RSS readeri:
 
-## Súbory
-- `.github/workflows/update-rss.yml`
-- `generate_rss.py`
-- `rss-items.json`
-- `boone-speleo-novinky.xml`
+https://dankez.github.io/speleo-rss/
 
-## Poznámka
-Výber správ stále robí Muse. Actions len generuje a publikuje RSS, takže netreba token do chatu ani vlastný Linux.
+## RSS XML
+https://dankez.github.io/speleo-rss/boone-speleo-novinky.xml
+
+## Ukážka najnovších noviniek
+- [FSE vydala anglickú príručku jaskynnej záchrany](https://dankez.github.io/speleo-rss/)
+- [Stalagmit Zerolín z jaskyne Ardales](https://dankez.github.io/speleo-rss/)
+- [Štúdia Les Pradelles](https://dankez.github.io/speleo-rss/)
+
+> GitHub README nevie naživo načítať RSS ako widget, preto je ukážka statická a živé zobrazenie je na GitHub Pages vyššie.
