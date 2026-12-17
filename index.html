@@ -2,12 +2,39 @@
 <html lang="sk">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boone – speleo novinky</title>
-<link rel="alternate" type="application/rss+xml" title="Boone – speleo novinky" href="boone-speleo-novinky.xml">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#111827;color:#e5e7eb;margin:0}
+main{max-width:900px;margin:0 auto;padding:24px}
+h1{font-size:28px;margin:0 0 8px}
+.sub{color:#9ca3af;margin-bottom:24px}
+article{background:#1f2937;border:1px solid #374151;border-radius:14px;padding:18px;margin:16px 0}
+article img{max-width:100%;border-radius:10px}
+a{color:#fbbf24;text-decoration:none}
+a:hover{text-decoration:underline}
+.meta{color:#9ca3af;font-size:14px}
+</style>
 </head>
 <body>
+<main>
 <h1>Boone – speleo novinky</h1>
-<p>RSS zdroj informatívnych speleologických noviniek pre pondelkový súhrn na blog.sss.sk.</p>
-<p><a href="boone-speleo-novinky.xml">boone-speleo-novinky.xml</a></p>
+<div class="sub">Informatívne speleologické novinky pre týždenný súhrn. RSS: <a href="boone-speleo-novinky.xml">boone-speleo-novinky.xml</a></div>
+<div id="items">Načítavam…</div>
+</main>
+<script>
+fetch('boone-speleo-novinky.xml').then(r=>r.text()).then(txt=>{
+ const xml=new DOMParser().parseFromString(txt,'text/xml');
+ const items=[...xml.querySelectorAll('item')];
+ document.getElementById('items').innerHTML=items.map(it=>{
+  const t=it.querySelector('title')?.textContent||'';
+  const l=it.querySelector('link')?.textContent||'#';
+  const d=it.querySelector('pubDate')?.textContent||'';
+  const desc=it.querySelector('description')?.textContent||'';
+  const img=it.querySelector('enclosure')?.getAttribute('url')||'';
+  return `<article><h2><a href="${l}">${t}</a></h2><div class="meta">${d}</div>${img?`<p><img src="${img}" alt=""></p>`:''}<p>${desc}</p><p><a href="${l}">Zdroj</a></p></article>`;
+ }).join('')||'Žiadne položky.';
+}).catch(e=>{document.getElementById('items').textContent='RSS sa nepodarilo načítať.'});
+</script>
 </body>
 </html>
