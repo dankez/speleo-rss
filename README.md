@@ -1,9 +1,18 @@
-# Boone – speleo novinky
+# Autonómne speleo RSS cez GitHub Actions
 
-Verejný RSS zdroj informatívnych speleologických noviniek v slovenčine pre pondelkový „Súhrn speleo noviniek“ na blog.sss.sk.
+Tento balík patrí do repozitára `dankez/speleo-rss`.
 
-- Súbor pre RSS čítačku: `boone-speleo-novinky.xml`
-- Obsah: súťaže, podujatia, kurzy, konferencie, publikácie, menší výskum, technika a bezpečnosť.
-- Veľké objavy, významné záchranné akcie a prelomové udalosti sem nepatria; tie sú určené na samostatný hlavný článok.
-- Každá položka obsahuje náhľadový obrázok (ak je dostupný pravdivý obrázok z originálu alebo oficiálne logo), zdroj a priamy odkaz na pôvodný článok; pri zdroji v inom jazyku než slovenčina alebo čeština aj Google Translate odkaz do slovenčiny.
-- Aktualizácia: raz týždenne, pred pondelkovým súhrnom, na tej istej adrese.
+## Ako to funguje
+1. Muse pripraví nové položky do `rss-items.json`.
+2. GitHub Actions spustí `generate_rss.py`.
+3. Actions zapíše `boone-speleo-novinky.xml` späť do repozitára.
+4. GitHub Pages zverejní RSS bez ďalšieho schvaľovania.
+
+## Súbory
+- `.github/workflows/update-rss.yml`
+- `generate_rss.py`
+- `rss-items.json`
+- `boone-speleo-novinky.xml`
+
+## Poznámka
+Výber správ stále robí Muse. Actions len generuje a publikuje RSS, takže netreba token do chatu ani vlastný Linux.
