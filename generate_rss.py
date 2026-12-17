@@ -41,3 +41,23 @@ for it in items:
 out += ['</channel>','</rss>']
 (base/"boone-speleo-novinky.xml").write_text("\n".join(out)+"\n", encoding="utf-8")
 print(base/"boone-speleo-novinky.xml")
+
+# Auto-update the small preview ("widget") in README.md between markers,
+# so it never goes stale when new items are added to rss-items.json.
+readme_path = base / "README.md"
+if readme_path.exists():
+    start, end = "<!-- SPELEO-NOVINKY:START -->", "<!-- SPELEO-NOVINKY:END -->"
+    lines = []
+    for it in items[:5]:
+        dt = datetime.fromisoformat(it["pubDate"])
+        title = str(it["title"]).replace("[", "(").replace("]", ")")
+        thumb = f'<img src="{esc(it["image_url"])}" width="96" alt=""> ' if it.get("image_url") else ""
+        lines.append(f'- {thumb}[{title}]({it["link"]}) — {dt:%d.%m.%Y}')
+    block = start + "\n" + "\n".join(lines) + "\n" + end
+    text = readme_path.read_text(encoding="utf-8")
+    if start in text and end in text:
+        text = text[:text.index(start)] + block + text[text.index(end) + len(end):]
+    else:
+        text = text.rstrip() + "\n\n## Ukážka najnovších noviniek\n\n" + block + "\n"
+    readme_path.write_text(text, encoding="utf-8")
+    print(readme_path)
