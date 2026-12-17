@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Generate Boone speleo RSS 2.0 from hidden_files/rss-items.json."""
+"""Generate Boone speleo RSS 2.0 from rss-items.json in the same directory."""
 import json, html
 from datetime import datetime
 from email.utils import format_datetime
 from pathlib import Path
-base = Path(__file__).resolve().parent.parent
-data = json.loads((base/"hidden_files/rss-items.json").read_text(encoding="utf-8"))
+base = Path(__file__).resolve().parent
+data = json.loads((base/"rss-items.json").read_text(encoding="utf-8"))
 items = sorted(data.get("items", []), key=lambda x: x.get("pubDate",""), reverse=True)[:100]
 now = format_datetime(datetime.now().astimezone())
 def esc(x): return html.escape(str(x or ""), quote=True)
@@ -39,5 +39,5 @@ for it in items:
                 f'<media:content url="{img}" medium="image" type="{typ}" />']
     out += [f'<content:encoded><![CDATA[{body}]]></content:encoded>', '</item>']
 out += ['</channel>','</rss>']
-(base/"files/boone-speleo-novinky.xml").write_text("\n".join(out)+"\n", encoding="utf-8")
-print(base/"files/boone-speleo-novinky.xml")
+(base/"boone-speleo-novinky.xml").write_text("\n".join(out)+"\n", encoding="utf-8")
+print(base/"boone-speleo-novinky.xml")
