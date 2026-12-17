@@ -1,27 +1,21 @@
 <!doctype html>
-<html lang="sk">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boone – speleo novinky</title>
+<html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Speleo novinky – RSS reader</title>
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#111827;color:#e5e7eb;margin:0}
-main{max-width:900px;margin:0 auto;padding:24px}
-h1{font-size:28px;margin:0 0 8px}
-.sub{color:#9ca3af;margin-bottom:24px}
-article{background:#1f2937;border:1px solid #374151;border-radius:14px;padding:18px;margin:16px 0}
-article img{max-width:100%;border-radius:10px}
-a{color:#fbbf24;text-decoration:none}
-a:hover{text-decoration:underline}
-.meta{color:#9ca3af;font-size:14px}
-</style>
-</head>
-<body>
-<main>
-<h1>Boone – speleo novinky</h1>
-<div class="sub">Informatívne speleologické novinky pre týždenný súhrn. RSS: <a href="boone-speleo-novinky.xml">boone-speleo-novinky.xml</a></div>
-<div id="items">Načítavam…</div>
-</main>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f6f7f9;color:#202124}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #dadce0;padding:14px 20px;display:flex;gap:16px;align-items:center;z-index:2}
+.logo{font-size:22px;font-weight:700}.logo span{color:#f9ab00}.search{flex:1;max-width:560px;background:#f1f3f4;border-radius:24px;padding:10px 16px;color:#5f6368}
+.layout{display:grid;grid-template-columns:260px 1fr;min-height:calc(100vh - 61px)}
+aside{background:#fff;border-right:1px solid #dadce0;padding:18px}aside b{display:block;margin-bottom:12px}.feed{padding:9px 10px;border-radius:0 18px 18px 0;background:#fef7e0;color:#b06000;font-weight:700}
+main{max-width:920px;width:100%;margin:0 auto;padding:22px}
+.item{background:#fff;border:1px solid #dadce0;border-radius:8px;margin:0 0 14px;padding:18px 20px;box-shadow:0 1px 2px rgba(60,64,67,.08)}
+.item h2{font-size:20px;line-height:1.3;margin:0 0 6px}.item h2 a{color:#202124;text-decoration:none}.item h2 a:hover{color:#1a73e8}
+.meta{color:#5f6368;font-size:13px;margin-bottom:12px}.item img{max-width:100%;border-radius:6px;margin:6px 0 12px}.desc{line-height:1.55;color:#3c4043}.actions{margin-top:14px;display:flex;gap:16px}.actions a{color:#1a73e8;text-decoration:none;font-size:14px;font-weight:700}
+@media(max-width:760px){.layout{grid-template-columns:1fr}aside{display:none}main{padding:14px}}
+</style></head><body>
+<header><div class="logo">Speleo <span>Reader</span></div><div class="search">Boone – speleo novinky</div><a href="boone-speleo-novinky.xml">RSS XML</a></header>
+<div class="layout"><aside><b>Odbery</b><div class="feed">Boone – speleo novinky</div></aside>
+<main><h1>Boone – speleo novinky</h1><div id="items">Načítavam RSS…</div></main></div>
 <script>
 fetch('boone-speleo-novinky.xml').then(r=>r.text()).then(txt=>{
  const xml=new DOMParser().parseFromString(txt,'text/xml');
@@ -29,12 +23,11 @@ fetch('boone-speleo-novinky.xml').then(r=>r.text()).then(txt=>{
  document.getElementById('items').innerHTML=items.map(it=>{
   const t=it.querySelector('title')?.textContent||'';
   const l=it.querySelector('link')?.textContent||'#';
-  const d=it.querySelector('pubDate')?.textContent||'';
+  const d=new Date(it.querySelector('pubDate')?.textContent||'').toLocaleString('sk-SK');
   const desc=it.querySelector('description')?.textContent||'';
+  const cat=it.querySelector('category')?.textContent||'Speleo';
   const img=it.querySelector('enclosure')?.getAttribute('url')||'';
-  return `<article><h2><a href="${l}">${t}</a></h2><div class="meta">${d}</div>${img?`<p><img src="${img}" alt=""></p>`:''}<p>${desc}</p><p><a href="${l}">Zdroj</a></p></article>`;
+  return `<article class="item"><h2><a href="${l}" target="_blank" rel="noopener">${t}</a></h2><div class="meta">${cat} · ${d}</div>${img?`<img src="${img}" alt="">`:''}<div class="desc">${desc}</div><div class="actions"><a href="${l}" target="_blank" rel="noopener">Otvoriť zdroj</a><a href="boone-speleo-novinky.xml">RSS</a></div></article>`;
  }).join('')||'Žiadne položky.';
-}).catch(e=>{document.getElementById('items').textContent='RSS sa nepodarilo načítať.'});
-</script>
-</body>
-</html>
+}).catch(()=>document.getElementById('items').textContent='RSS sa nepodarilo načítať.');
+</script></body></html>
