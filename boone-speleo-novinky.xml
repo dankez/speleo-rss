@@ -1,19 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
-<title>Boone – zahraničné speleo novinky</title>
+<title>Boone – speleo novinky do týždenného súhrnu</title>
 <link>https://blog.sss.sk/</link>
-<description>Zahraničné speleo novinky v slovenčine. Veľké objavy a záchranné akcie patria ako wow článok na blog.sss.sk, nie do RSS.</description>
+<description>Informatívne speleologické novinky v slovenčine: súťaže, podujatia, kurzy, konferencie, publikácie a menšie výskumné správy. Veľké objavy, záchranné akcie a prelomové udalosti patria do samostatného hlavného článku, nie do tohto RSS.</description>
 <language>sk</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:31:37 +0100</lastBuildDate>
-<ttl>10080</ttl>
+<lastBuildDate>Sat, 19 Dec 2026 12:48:45 +0000</lastBuildDate>
+<ttl>1440</ttl>
 <item>
 <title>Nový jaskynný druh Borysthenes yingae z vápencovej jaskyne Kanida-gama na ostrovoch Rjúkjú</title>
 <link>https://www.aemnp.eu/acta-entomologica/volume-66-number-2/2065/the-second-cavernicolous-species-of-borysthenes-planthoppers-and-its-epigean-relatives-from-the-ryukyu-islands-with-taxonomic-notes-on-b-maculatus-hemiptera-fulgoromorpha-cixiidae.html</link>
 <guid isPermaLink="true">https://doi.org/10.37520/aemnp.2026.031</guid>
 <pubDate>Sat, 19 Dec 2026 07:46:43 +0100</pubDate>
 <category>Biospeleológia</category>
-<category>Zahraničie</category>
 <description>Štúdia publikovaná online 18. decembra 2026 v Acta Entomologica Musei Nationalis Pragae opisuje Borysthenes yingae, len druhý známy jaskynný druh rodu Borysthenes a prvý zaznamenaný v jaskyniach ostrovov Rjúkjú. Autor ho našiel v novembri 2025 výlučne v malej sieni vápencovej jaskyne Kanida-gama na ostrove Miyagi pri Okinave, 50–100 metrov od druhého vchodu, kde dospelé jedince aj nymfy žili na vlhkých stenách pri koreňoch visiacich zo stropu. Druh dlhý približne 5 milimetrov je výrazne troglomorfný: má bledé sfarbenie, redukované vínovočervené oči a skrátené predné krídla. Hoci sa vonkajším vzhľadom líši od všetkých príbuzných, genitálie má veľmi podobné povrchovému druhu B. sekii, čo autor hodnotí ako pozoruhodný prípad paralelnej evolúcie a nezávislého prispôsobenia sa podzemiu.</description>
 <enclosure url="https://www.aemnp.eu/data/hierarchy-148/preview-2118-volume-66-number-2.png" length="0" type="image/png" />
 <media:thumbnail url="https://www.aemnp.eu/data/hierarchy-148/preview-2118-volume-66-number-2.png" />
@@ -26,7 +25,6 @@
 <guid isPermaLink="true">https://doi.org/10.11646/zootaxa.5919.2.3</guid>
 <pubDate>Fri, 18 Dec 2026 07:46:43 +0100</pubDate>
 <category>Biospeleológia</category>
-<category>Zahraničie</category>
 <description>Štúdia publikovaná 16. decembra 2026 v časopise Zootaxa opisuje nový druh dlhonohého polozemského kraba Tiwaripotamon baitulongensis z ostrova Trà Ngọ v súostroví Vân Đồn v oblasti Cái Lim národného parku Bái Tử Long v severnom Vietname. Kraby našli vo vnútri ostrovne izolovaných vápencových a krasových jaskýň a v priľahlých sladkovodných nádržiach. Majú vyblednuté sfarbenie a predĺžené kráčavé nohy, najmä meri a dactyli, ako znaky prispôsobenia podzemnému životu, oči však zostávajú vyvinuté s čiernou rohovkou. Morfologické a genetické porovnanie nový druh odlišuje od príbuzných T. edostilus, T. pluviosum a T. caeruleum; autori ho vysvetľujú ostrovnou izoláciou po postglaciálnom vzostupe morskej hladiny, ktorý Trà Ngọ a Vân Đồn oddelil od pevniny a blízkeho súostrovia Cát Bà.</description>
 <enclosure url="https://mapress.com/public/journals/1/pageHeaderLogoImage_en_US.png" length="91646" type="image/png" />
 <media:thumbnail url="https://mapress.com/public/journals/1/pageHeaderLogoImage_en_US.png" />
@@ -39,7 +37,6 @@
 <guid isPermaLink="true">https://www.eurospeleo.eu/2026/12/16/new-cave-rescue-handbook/</guid>
 <pubDate>Thu, 17 Dec 2026 07:46:43 +0100</pubDate>
 <category>Publikácia a bezpečnosť</category>
-<category>Zahraničie</category>
 <description>Európska speleologická federácia 16. decembra 2026 upozornila na anglické vydanie Cave Rescue – A Handbook for the Everyday Heroes of the Deep. Knihu vydal József Mészáros a napísal ju spolu s členmi Maďarskej jaskynnej záchrannej služby, v ktorej všetci autori pôsobia. Má 280 strán, viac než 250 ilustrácií a čerpá z viac než 60 rokov skúseností; v jednej anglickej referenčnej príručke spája poznatky a osvedčené postupy jaskynnej záchrany pre medzinárodné publikum.</description>
 <enclosure url="https://www.eurospeleo.eu/wp-content/uploads/2026/12/Caverescue_book.jpg" length="54757" type="image/jpeg" />
 <media:thumbnail url="https://www.eurospeleo.eu/wp-content/uploads/2026/12/Caverescue_book.jpg" />
@@ -52,7 +49,6 @@
 <guid isPermaLink="true">https://cp.copernicus.org/articles/22/2259/2026/</guid>
 <pubDate>Thu, 17 Dec 2026 07:46:43 +0100</pubDate>
 <category>Výskum jaskýň a krasu</category>
-<category>Zahraničie</category>
 <description>Štúdia publikovaná 16. decembra 2026 v Climate of the Past rekonštruuje hydroklímu južnej Ibérie z laminovaného stalagmitu Zerolín z jaskyne Ardales. Chronológiu ukotvuje datovanie U–Th, počítanie ročných vrstiev a farebné modelovanie; stopové prvky, stabilné izotopy, petrografia a geochemické modelovanie ukazujú striedanie vlhších a suchších fáz počas prechodu od stredovekej klimatickej anomálie k malej dobe ľadovej. Štyri suché intervaly autori kladú približne do rokov 1125, 1250, 1500 a 1560, pričom najvýraznejšie sú okolo rokov 1125 a 1560. Obdobia 1320–1450 a 1600–1700 majú väčšiu variabilitu, ktorú spájajú so silnejším vplyvom stredomorských konvektívnych zrážok z odrezaných níží (DANA).</description>
 <enclosure url="https://cp.copernicus.org/articles/22/2259/2026/cp-22-2259-2026-f01-web.jpg" length="1097476" type="image/jpeg" />
 <media:thumbnail url="https://cp.copernicus.org/articles/22/2259/2026/cp-22-2259-2026-f01-web.jpg" />
@@ -65,7 +61,6 @@
 <guid isPermaLink="true">https://www.science.org/doi/full/10.1126/sciadv.aeh5455</guid>
 <pubDate>Thu, 17 Dec 2026 07:46:43 +0100</pubDate>
 <category>Archeológia v jaskyniach</category>
-<category>Zahraničie</category>
 <description>Štúdia publikovaná 16. decembra 2026 v Science Advances porovnala rezy na kostiach z otvorenej krasovej jaskyne Les Pradelles vo Francúzsku, loveckého tábora starého približne 57 000 rokov. Z 1 889 fragmentov dlhých kostí sobov malo rezy 59 %, z 13 fragmentov dlhých kostí neandertálcov 92 %; priemerne išlo o 3,9 rezu na fragment soba a 15,9 rezu na fragment neandertálca. Pozdĺžne rezy na sobích kostiach zodpovedajú oddeľovaniu mäsa na sušenie a neskoršiu spotrebu, pri neandertálskych kostiach takýto vzor chýba. Autori preto uzatvárajú, že zaobchádzanie s telami neandertálcov nemožno vysvetliť len získavaním potravy a pravdepodobne malo aj nevýživové dôvody; konkrétny motív štúdia neurčuje.</description>
 <enclosure url="https://www.science.org/cms/10.1126/sciadv.aeh5455/asset/b6946f1a-b8ef-4580-959d-230ca14582e2/assets/images/large/sciadv.aeh5455-f1.jpg" length="2354994" type="image/jpeg" />
 <media:thumbnail url="https://www.science.org/cms/10.1126/sciadv.aeh5455/asset/b6946f1a-b8ef-4580-959d-230ca14582e2/assets/images/large/sciadv.aeh5455-f1.jpg" />
@@ -78,7 +73,6 @@
 <guid isPermaLink="true">https://doi.org/10.3897/bdj.14.e212123</guid>
 <pubDate>Tue, 15 Dec 2026 07:46:43 +0100</pubDate>
 <category>Biospeleológia</category>
-<category>Zahraničie</category>
 <description>Štúdia publikovaná 14. decembra 2026 v Biodiversity Data Journal opisuje dva nové druhy jaskynných svrčkov podrodu Gymnaeta z krasových jaskýň v oblasti Xiangxi v čínskej provincii Hunan: Tachycines (Gymnaeta) wulongshanensis z jaskyne Fengdong a Tachycines (Gymnaeta) fenghuangensis z nemenovanej jaskyne v okrese Fenghuang. Morfologické porovnanie a analýza mitochondriálneho génu COI ukázali, že oba druhy tvoria samostatné, dobre podložené línie s genetickou vzdialenosťou 8,8–9,2 %. Obom chýbajú oči a očká, čo autori považujú za znak prispôsobenia jaskynnému prostrediu; či sú výlučne jaskynné, zatiaľ nemožno potvrdiť, pretože okolité povrchové biotopy systematicky neskúmali.</description>
 <enclosure url="https://binary.pensoft.net/fig/1812825/singlefigAOF/file.jpg" length="136187" type="image/png" />
 <media:thumbnail url="https://binary.pensoft.net/fig/1812825/singlefigAOF/file.jpg" />
@@ -91,7 +85,6 @@
 <guid isPermaLink="true">https://worldculturefestival.vn/en/nhieu-bi-an-cho-kham-pha-o-ho-sut-bang-3-san-bong-tai-phong-nha-ke-bang</guid>
 <pubDate>Mon, 14 Dec 2026 07:46:43 +0100</pubDate>
 <category>Expedícia a prieskum krasu</category>
-<category>Zahraničie</category>
 <description>Jaskyniarski odborníci a spoločnosť Jungle Boss plánujú v roku 2027 pokračovať v prieskume obrovského závrtu v oblasti Chà Nòi – Khe Gát v národnom parku Phong Nha – Kẻ Bàng vo Vietname. Závrt má otvor približne 190 × 140 metrov, vnútorný priestor asi 250 × 200 metrov a hĺbku 120 metrov. Pri prieskume v júli 2025 tím nenašiel priamy vstup do predpokladaného jaskynného systému, len 5 metrov vysokú a 12–15 metrov hlbokú puklinu bez prúdenia vzduchu. Návrat má preskúmať nedostupné časti a hľadať nové prístupy.</description>
 <enclosure url="https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/13/1797119042974_ho-sut-trong-vuong-quoc-gia-phong-nha-ke-bangjugleboos-11-1792717146648.jpeg" length="189068" type="image/jpeg" />
 <media:thumbnail url="https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/13/1797119042974_ho-sut-trong-vuong-quoc-gia-phong-nha-ke-bangjugleboos-11-1792717146648.jpeg" />
@@ -104,7 +97,6 @@
 <guid isPermaLink="true">https://link.springer.com/article/10.1007/s12371-026-01506-0</guid>
 <pubDate>Sun, 13 Dec 2026 17:14:21 +0100</pubDate>
 <category>Biospeleológia a ochrana jaskýň</category>
-<category>Zahraničie</category>
 <description>Štúdia publikovaná 9. decembra 2026 v časopise Geoheritage prináša prvú integrovanú charakteristiku jaskyne Vale Telheiro v UNESCO globálnom geoparku Algarvensis na juhu Portugalska. Spája geologické, ekologické, atmosférické a paleoklimatické údaje: jaskyňa hostí najbohatšie spoločenstvo jaskynnej fauny v Portugalsku vrátane viac než 20 troglobiontných druhov, má stabilnú teplotu 17–18 °C a nedávno v nej nainštalovali prvú dlhodobú ekologickú výskumnú stanicu (LTER) v jaskyni v západnej Európe. Nedávno bola vyhlásená za miestnu prírodnú pamiatku.</description>
 <enclosure url="https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12371-026-01506-0/MediaObjects/12371_2026_1506_Fig1_HTML.png" length="710872" type="image/png" />
 <media:thumbnail url="https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12371-026-01506-0/MediaObjects/12371_2026_1506_Fig1_HTML.png" />
@@ -117,7 +109,6 @@
 <guid isPermaLink="true">https://www.nature.com/articles/s41467-026-79804-y</guid>
 <pubDate>Sun, 13 Dec 2026 07:46:43 +0100</pubDate>
 <category>Výskum jaskýň</category>
-<category>Zahraničie</category>
 <description>Štúdia v Nature Communications analyzovala 60,6 cm dlhý stalagmit TM-17 z jaskyne Tham Doun Mai v severnom Laose, ktorý rástol približne 38 000 rokov. Poškodenie mikrobiálnej DNA v jeho vrstvách pribúda predvídateľne s vekom, takže môže pomôcť časovo zaradiť vzorky a posúdiť, či sa v jaskynných sedimentoch oplatí hľadať starú DNA. Autori upozorňujú, že zatiaľ nejde o univerzálne DNA hodiny a metódu treba overiť na ďalších stalagmitoch.</description>
 <enclosure url="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79804-y/MediaObjects/41467_2026_79804_Fig1_HTML.png" length="251446" type="image/png" />
 <media:thumbnail url="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-79804-y/MediaObjects/41467_2026_79804_Fig1_HTML.png" />
@@ -130,7 +121,6 @@
 <guid isPermaLink="true">https://doi.org/10.1038/s41597-026-09054-6</guid>
 <pubDate>Sun, 13 Dec 2026 07:46:43 +0100</pubDate>
 <category>Biospeleológia</category>
-<category>Zahraničie</category>
 <description>Dataset publikovaný 12. decembra 2026 v Scientific Data zhŕňa 1 459 záznamov o 45 druhoch stonôžok čeľade Lithobiidae zo 611 lokalít v jaskyniach severozápadného Balkánu a Dinárskeho krasu. Doplnený je meraniami 12 funkčných znakov pri 118 jedincoch z 32 druhov a má slúžiť ako štandardizovaný základ pre ďalší výskum taxonómie, rozšírenia a ekológie jaskynných stonôžok.</description>
 <enclosure url="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41597-026-09054-6/MediaObjects/41597_2026_9054_Fig1_HTML.png" length="658895" type="image/png" />
 <media:thumbnail url="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41597-026-09054-6/MediaObjects/41597_2026_9054_Fig1_HTML.png" />
@@ -143,7 +133,6 @@
 <guid isPermaLink="true">https://lucamemorial.org/finale-2026/</guid>
 <pubDate>Sat, 12 Dec 2026 09:36:00 +0100</pubDate>
 <category>Fotografická súťaž</category>
-<category>Zahraničie</category>
 <description>Medzinárodná fotografická súťaž výhradne pre jaskyniarstvo a kaňoning otvorila záverečné kolo FINALE 2026. Účasť je bezplatná, každý autor môže prihlásiť najviac osem fotografií vytvorených v roku 2026. Hlavnou cenou je 3 000 amerických dolárov. Uzávierka je 31. januára 2027 o 23:59.</description>
 <enclosure url="https://lucamemorial.org/wp-content/uploads/elementor/thumbs/ff26-main-white-brands-rxbp9tyulhvbytldm0kfatmpkc0b2wh7cs5gpail74.jpg" length="18171" type="image/jpeg" />
 <media:thumbnail url="https://lucamemorial.org/wp-content/uploads/elementor/thumbs/ff26-main-white-brands-rxbp9tyulhvbytldm0kfatmpkc0b2wh7cs5gpail74.jpg" />
@@ -156,7 +145,6 @@
 <guid isPermaLink="true">https://congres2027.speleo-doubs.com/concours-photo</guid>
 <pubDate>Sat, 12 Dec 2026 09:36:00 +0100</pubDate>
 <category>Fotografická súťaž</category>
-<category>Zahraničie</category>
 <description>Pri francúzsko-švajčiarskom speleologickom kongrese Morteau 2027 sa koná bezplatná fotografická súťaž. Autor môže prihlásiť najviac šesť fotografií v štyroch speleo kategóriách a vybrané práce budú vystavené počas kongresu. Uzávierka je 1. marca 2027.</description>
 <enclosure url="https://congres2027.speleo-doubs.com/wp-content/uploads/2026/03/cropped-logo-congres2027-fond-blanc-V1.png" length="278228" type="image/png" />
 <media:thumbnail url="https://congres2027.speleo-doubs.com/wp-content/uploads/2026/03/cropped-logo-congres2027-fond-blanc-V1.png" />
