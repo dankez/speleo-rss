@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<title>Boone – SK speleo novinky</title>
+<link>https://blog.sss.sk/</link>
+<description>Slovenské speleo novinky vrátane verejných originálnych príspevkov slovenských speleoklubov z Facebooku (tag FB + meno klubu). Veľké objavy a záchranné akcie patria ako wow článok na blog.sss.sk, nie do RSS.</description>
+<language>sk</language>
+<lastBuildDate>Sat, 19 Dec 2026 10:31:37 +0100</lastBuildDate>
+<ttl>10080</ttl>
+</channel>
+</rss>
