@@ -1,0 +1,376 @@
+{
+  "created_at": "2026-12-11",
+  "items": [
+    {
+      "blog_url": "https://blog.sss.sk/2026/12/11/kranj-foto-fest-2027-otvorena-vyzva-pre-fotografov/",
+      "event_key": "kranj-foto-fest-2027-open-call",
+      "featured_media": 4264,
+      "first_seen": "2026-12-11",
+      "notes": "Publikované cez Postie 2026-12-11, používateľ článok stiahol, pretože nešlo o jaskyniarsku súťaž a chýbala dostatočná speleo súvislosť. Nepublikovať znova.",
+      "published_at": "2026-12-11T14:12:17",
+      "source_url": "https://kranjfotofest.org/en/open-call-2027/",
+      "status": "withdrawn_by_user",
+      "title": "Kranj Foto Fest 2027: otvorená výzva pre fotografov"
+    },
+    {
+      "event_key": "jaskyna-teplica-tisovec-predlzenie-2026-12",
+      "first_seen": "2026-12-11",
+      "source_url": "https://blog.sss.sk/2026/12/08/o-78m-pod-vodnou-hladinou-predlzena-jaskyna-teplica-v-tisovci/",
+      "status": "published_on_blog",
+      "title": "O 78m pod vodnou hladinou predĺžená jaskyňa Teplica v Tisovci"
+    },
+    {
+      "event_key": "brestovska-jaskyna-piaty-sifon-2026-11",
+      "first_seen": "2026-12-11",
+      "source_url": "https://blog.sss.sk/2026/11/27/piaty-sifon-v-brestovskej-jaskyni-je-prekonany/",
+      "status": "published_on_blog",
+      "title": "Piaty sifón v Brestovskej jaskyni je prekonaný"
+    },
+    {
+      "event_key": "suhrn-speleo-noviniek-2026-w50",
+      "first_seen": "2026-12-11",
+      "source_url": "https://blog.sss.sk/2026/12/07/speleo-news-sk-2026-w50/",
+      "status": "published_on_blog",
+      "title": "Súhrn speleo noviniek (50. týždeň 2026)"
+    },
+    {
+      "blog_url": "https://blog.sss.sk/2026/12/11/v-bulharskej-jaskyni-jantra-prekonali-treti-sifon-a-nasli-150-metrovu-sien/",
+      "draft_file": "~/workspace/goals/automatiz-cia-speleo-l-nkov-pre-blog-sss-sk/files/jaskyna-jantra-treti-sifon-navrh.md",
+      "event_key": "jaskyna-jantra-treti-sifon-nova-sien-2026-12",
+      "featured_media": 4267,
+      "first_seen": "2026-12-11",
+      "image_credit": "Účastníci na konci expedície, Ilinda Evtimova a Krum Sirakov, cez BTA",
+      "image_url": "https://www.bta.bg/upload/14204539/viber_%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2026-12-10_10-01-10-072.jpg?l=1000&original=",
+      "notes": "Skutočná speleologická správa z 2026-12-10. Publikované cez Postie 2026-12-11T15:01:41 s logom BTA ako featured image (médium 4267, bta-logo.png); overené cez verejné WordPress REST rozhranie blog.sss.sk 2026-12-11. Slovenský text obsahuje zdroj BTA, priamy odkaz na bulharský originál aj Google Translate odkaz do slovenčiny.",
+      "published_at": "2026-12-11T15:01:41",
+      "source_url": "https://www.bulnews.com/2026/12/10/365490.html",
+      "status": "published_on_blog",
+      "title": "V bulharskej jaskyni Jantra prekonali tretí sifón a našli 150-metrovú sieň"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "luca-memorial-finale-2026",
+      "first_seen": "2026-12-12",
+      "notes": "Informatívna speleo fotografická súťaž; patrí do RSS pre pondelkový súhrn, nie ako hlavný článok.",
+      "source_url": "https://lucamemorial.org/finale-2026/",
+      "status": "rss_added",
+      "title": "Luca Memorial FINALE 2026: jaskyniarske fotografie môžu získať 3 000 dolárov"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "morteau-2027-foto-sutaz",
+      "first_seen": "2026-12-12",
+      "notes": "Informatívna speleo fotografická súťaž; patrí do RSS pre pondelkový súhrn, nie ako hlavný článok.",
+      "source_url": "https://congres2027.speleo-doubs.com/concours-photo",
+      "status": "rss_added",
+      "title": "Morteau 2027: fotografická súťaž pri speleologickom kongrese"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "tham-doun-mai-stalagmit-mikrobialna-dna-2026-12",
+      "first_seen": "2026-12-13",
+      "notes": "Štúdia Nature Communications z 8. 12. 2026, spravodajsky zachytená 11. 12. 2026; informatívny výskum jaskynného stalagmitu, nie wow správa.",
+      "source_url": "https://www.nature.com/articles/s41467-026-79804-y",
+      "status": "rss_added",
+      "title": "Stalagmit z Laosu uchoval mikrobiálnu DNA ako časový záznam za 38 000 rokov"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "severozapadny-balkan-jaskynne-stonozky-katalog-2026-12",
+      "first_seen": "2026-12-13",
+      "notes": "Dataset Scientific Data z 12. 12. 2026; informatívna biospeleologická publikácia, nie wow správa.",
+      "source_url": "https://doi.org/10.1038/s41597-026-09054-6",
+      "status": "rss_added",
+      "title": "Nový katalóg mapuje 45 druhov stonôžok v jaskyniach severozápadného Balkánu"
+    },
+    {
+      "event_key": "macocha-krt-2026-12",
+      "first_seen": "2026-12-13",
+      "notes": "Zamietnuté: kuriozita a turistická pozvánka, bez podstatnej speleologickej hodnoty.",
+      "source_url": "https://aroundprague.cz/en/news/curious/a-mole-has-made-its-home-at-the-bottom-of-the-macocha-abyss-and-no-one-knows-how",
+      "status": "rejected",
+      "title": "Krt na dne Macochy"
+    },
+    {
+      "event_key": "copelatus-smaug-brazilia-2026-12",
+      "first_seen": "2026-12-13",
+      "notes": "Zamietnuté pre toto okno: primárna publikácia je staršia než 48 hodín (spravodajstvo 9. 12. 2026), neskoršie prevzatia nie sú nová správa.",
+      "source_url": "https://mapress.com/zt/article/view/zootaxa.5910.3.7",
+      "status": "rejected",
+      "title": "Copelatus smaug z brazílskej jaskyne"
+    },
+    {
+      "event_key": "australia-skryte-jaskynne-siete-2026-11",
+      "first_seen": "2026-12-13",
+      "notes": "Zamietnuté: pôvodná správa z 27. 11. 2026 prezentovaná ako nová.",
+      "source_url": "https://globalpressmedia.com/article/scientists-reveal-vast-hidden-cave-networks-beneath-australia-s-ancient-riverbeds",
+      "status": "rejected",
+      "title": "Skryté jaskynné siete v Austrálii"
+    },
+    {
+      "blog_url": "https://blog.sss.sk/2026/12/13/v-skocjanskych-jaskyniach-objavili-novu-jaskynu-jama-nad-orjaki/",
+      "classification": "wow_main_post",
+      "draft_file": "~/workspace/goals/automatiz-cia-speleo-l-nkov-pre-blog-sss-sk/files/jama-nad-orjaki-navrh.md",
+      "event_key": "jama-nad-orjaki-skocjanske-jame-2026-12",
+      "first_seen": "2026-12-13",
+      "image_credit": "Domen Mahne, cez Park Škocjanske jame",
+      "image_url": "https://www.park-skocjanske-jame.si/image/medium/4281",
+      "notes": "Wow správa: nová chodba Jama nad Orjaki nad Martelovou dvoranou, 11 akcií JD Sežana, 505 hodín, 800 m lán; spravodajsky 11. 12. 2026, primárny zdroj Park Škocjanske jame. Používateľ schválil kartu odoslania s úpravou textu (jaskyňa→chodba), e-mail na clanokblog@sss.sk odoslaný 13. 12. 2026 s fotografiou Domena Mahneho a článok bol overený ako publikovaný na blog.sss.sk.",
+      "published_at": "2026-12-13",
+      "source_url": "https://www.park-skocjanske-jame.si/novice/odkritje-nove-jame-nad-orjaki-v-martelovi-dvorani",
+      "status": "published_on_blog",
+      "title": "V Škocjanských jaskyniach objavili novú jaskyňu Jama nad Orjaki"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "vale-telheiro-geoheritage-2026-12",
+      "first_seen": "2026-12-13",
+      "notes": "Štúdia Geoheritage z 9. 12. 2026; informatívna biospeleologická/ochranárska publikácia, nie wow správa.",
+      "source_url": "https://link.springer.com/article/10.1007/s12371-026-01506-0",
+      "status": "rss_added",
+      "title": "Jaskyňa Vale Telheiro v Portugalsku: prvá súhrnná charakteristika hotspotu podzemnej biodiverzity"
+    },
+    {
+      "event_key": "espeleo-18-2026",
+      "first_seen": "2026-12-13",
+      "notes": "Zamietnuté ako duplicita pre Booneho RSS: číslo už 6. 12. 2026 uviedli české speleo zdroje zaradené do pondelkového súhrnu (Cz_Speleo na sss.sk).",
+      "source_url": "https://www.scintilena.com/espeleo-18-2026-dalla-giornata-unesco-delle-grotte-al-carsismo-salino-in-romania/12/08/",
+      "status": "rejected",
+      "title": "Vyšlo eSpeleo 18/2026"
+    },
+    {
+      "event_key": "turisticke-otvaracie-hodiny-jaskyn-2026-12",
+      "first_seen": "2026-12-13",
+      "notes": "Zamietnuté: turistické otváracie hodiny a sezónne prehliadky bez speleologickej novinky (Správa jeskyní ČR, Speleostřípky 2026/49 z 8. 12. 2026; obdobné správy SSJ).",
+      "source_url": "https://www.caves.cz/aktuality/speleostripky-2026/49",
+      "status": "rejected",
+      "title": "Zimné otváracie hodiny a mikulášske prehliadky sprístupnených jaskýň"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "phong-nha-ke-bang-zavrt-expedicia-2027",
+      "first_seen": "2026-12-14",
+      "notes": "Správa z 13. 12. 2026 o plánovanom návrate expedície v roku 2027; samotný závrt bol preskúmaný v júli 2025 a oznámený v októbri 2026, novinkou je plán pokračovania prieskumu. Informatívne, nie wow. Dĺžka obrázka v bajtoch nebola z dostupného zdroja overiteľná, enclosure má length 0.",
+      "source_url": "https://worldculturefestival.vn/en/nhieu-bi-an-cho-kham-pha-o-ho-sut-bang-3-san-bong-tai-phong-nha-ke-bang",
+      "status": "rss_added",
+      "title": "Phong Nha – Kẻ Bàng: expedícia sa v roku 2027 vráti k obrovskému závrtu"
+    },
+    {
+      "event_key": "eagles-nest-speleopotapac-umrtie-2026-12",
+      "first_seen": "2026-12-14",
+      "notes": "Zamietnuté: tragická nehoda jednotlivca bez významnej záchrannej akcie a bez novej speleologickej informácie vhodnej do súhrnu; príčina nebola určená.",
+      "source_url": "https://verobeach.gatorcurrent.com/article/cave-diver-found-dead-at-eagles-nest-site-in-hernando-county-hcso-9zyu0s?site=verobeach",
+      "status": "rejected",
+      "title": "Úmrtie speleopotápača v Eagle's Nest"
+    },
+    {
+      "event_key": "australia-skryte-jaskynne-siete-2026-11-duplicita-2026-12-14",
+      "first_seen": "2026-12-14",
+      "notes": "Zamietnuté: duplicita už zamietnutej správy z 27. 11. 2026 prezentovanej ako nová.",
+      "source_url": "https://wireobserver.com/article/scientists-uncover-hidden-cave-networks-beneath-australia-s-ancient-riverbeds",
+      "status": "rejected",
+      "title": "Skryté jaskynné siete v Austrálii (prevzatie)"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "gymnaeta-hunan-nove-druhy-2026-12",
+      "first_seen": "2026-12-15",
+      "notes": "Štúdia Biodiversity Data Journal z 14. 12. 2026; informatívna biospeleologická publikácia o dvoch nových druhoch jaskynných svrčkov, nie wow správa.",
+      "source_url": "https://doi.org/10.3897/bdj.14.e212123",
+      "status": "rss_added",
+      "title": "Dva nové druhy jaskynných svrčkov z krasových jaskýň v čínskom Hunane"
+    },
+    {
+      "event_key": "mammoth-cave-australia-netopiere-swarming-2026-12",
+      "first_seen": "2026-12-15",
+      "notes": "Zamietnuté pre toto okno: primárna štúdia v Australian Mammalogy vyšla 2. 12. 2026, teda mimo 48-hodinového okna; tlačová správa Murdoch University z 14. 12. 2026 nie je nová primárna správa.",
+      "source_url": "https://doi.org/10.1071/AM26033",
+      "status": "rejected",
+      "title": "Jesenné rojenie netopierov v Mammoth Cave v Austrálii"
+    },
+    {
+      "event_key": "bcoming-kambodza-kras-finalny-newsletter-2026-12",
+      "first_seen": "2026-12-16",
+      "notes": "Zamietnuté pre toto okno: newsletter z 15. 12. 2026 len sumarizuje staršie výstupy projektu; kambodžské usmernenia vyšli v januári 2026 a Karst Biodiversity Report v marci 2026, nejde o novú primárnu správu.",
+      "source_url": "https://www.linkedin.com/pulse/bcoming-final-project-newsletter-bcomingeu-atd6e",
+      "status": "rejected",
+      "title": "BCOMING: záverečný newsletter o krasových jaskyniach Kambodže"
+    },
+    {
+      "event_key": "luohandu-jaskyna-mikrobialna-fixacia-uhliku-2026-12",
+      "first_seen": "2026-12-16",
+      "notes": "Zamietnuté pre toto okno: článok v Environmental Research bol elektronicky publikovaný 30. 10. 2026; dátum 15. 12. 2026 je dátum čísla časopisu, nie nová správa.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42962793/",
+      "status": "rejected",
+      "title": "Mikrobiálna fixácia uhlíka v krasovej jaskyni Luohandu"
+    },
+    {
+      "event_key": "proteus-jaskyne-pramene-hydrobiologia-2026-12",
+      "first_seen": "2026-12-16",
+      "notes": "Zamietnuté pre toto okno: štúdia Hydrobiologia bola online publikovaná 2. 10. 2025, nejde o novú správu z posledných 48 hodín.",
+      "source_url": "https://link.springer.com/article/10.1007/s10750-025-06000-2",
+      "status": "rejected",
+      "title": "Proteus medzi jaskyňami a krasovými prameňmi"
+    },
+    {
+      "event_key": "demon-cavefish-bobcat-cave-2026-12",
+      "first_seen": "2026-12-16",
+      "notes": "Zamietnuté pre toto okno: primárna štúdia v Scientific Reports vyšla 6. 7. 2026; neskoršie prevzatia nie sú nová správa.",
+      "source_url": "https://www.uah.edu/news/news/hiding-plain-sight-uah-researchers-discover-new-demon-cavefish-in-north-alabama-cave",
+      "status": "rejected",
+      "title": "Demon Cavefish z Bobcat Cave"
+    },
+    {
+      "event_key": "ubtech-humanoidy-mock-cave-rescue-2026-12",
+      "first_seen": "2026-12-16",
+      "notes": "Zamietnuté: propagačný test robotov pri simulovanej záchrane baníkov, nie speleologická technika ani skutočná jaskynná záchranná akcia.",
+      "source_url": "https://interestingengineering.com/ai-robotics/ubtech-humanoids-help-rescue-trapped-miners",
+      "status": "rejected",
+      "title": "Humanoidné roboty pri simulovanej záchrane v jaskyni/bani"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "cave-rescue-handbook-anglicke-vydanie-2026-12",
+      "first_seen": "2026-12-17",
+      "notes": "Oznámenie European Speleological Federation zo 16. 12. 2026 o anglickom vydaní príručky maďarskej jaskynnej záchrannej služby; informatívna publikácia o bezpečnosti, nie wow správa.",
+      "source_url": "https://www.eurospeleo.eu/2026/12/16/new-cave-rescue-handbook/",
+      "status": "rss_added",
+      "title": "Nová anglická príručka jaskynnej záchrany od maďarských záchranárov"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "ardales-stalagmit-zerolin-suche-obdobia-2026-12",
+      "first_seen": "2026-12-17",
+      "notes": "Štúdia Climate of the Past publikovaná 16. 12. 2026 (DOI 10.5194/cp-22-2259-2026); informatívny výskum jaskynného stalagmitu, nie wow správa.",
+      "source_url": "https://cp.copernicus.org/articles/22/2259/2026/",
+      "status": "rss_added",
+      "title": "Stalagmit Zerolín z jaskyne Ardales odhalil štyri suché obdobia za posledné tisícročie"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "les-pradelles-neandertalci-rezy-2026-12",
+      "first_seen": "2026-12-17",
+      "notes": "Štúdia Science Advances publikovaná 16. 12. 2026 (DOI 10.1126/sciadv.aeh5455) o archeológii v otvorenej krasovej jaskyni Les Pradelles; informatívna výskumná správa, nie wow správa.",
+      "source_url": "https://www.science.org/doi/full/10.1126/sciadv.aeh5455",
+      "status": "rss_added",
+      "title": "Jaskyňa Les Pradelles: spracovanie tiel neandertálcov sa líšilo od spracovania sobov"
+    },
+    {
+      "event_key": "turks-caicos-jaskyna-keramicka-nadoba-2026-12",
+      "first_seen": "2026-12-17",
+      "notes": "Zamietnuté: nádobu našli pred niekoľkými rokmi a správa sa týka najmä múzejného získania a konzervácie; nejde o novú speleologickú informáciu.",
+      "source_url": "https://phys.org/news/2026-12-archaeologists-indigenous-pottery-vessel-turks.html",
+      "status": "rejected",
+      "title": "Keramická nádoba z jaskyne na Turks a Caicos"
+    },
+    {
+      "event_key": "tasmania-rybari-morska-jaskyna-2026-12",
+      "first_seen": "2026-12-17",
+      "notes": "Zamietnuté: námorná nehoda zo 16. 12. 2026, morská jaskyňa je len miesto uviaznutia lode; nejde o speleológiu ani jaskynnú záchrannú akciu.",
+      "source_url": "https://crew-board.net/news/australia-tasmania-crayfishing-boat-minnamurra-cliff-rescue-epirb-lifejackets",
+      "status": "rejected",
+      "title": "Rybári a loď v morskej jaskyni v Tasmánii"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "tiwaripotamon-baitulongensis-vietnam-2026-12",
+      "first_seen": "2026-12-18",
+      "notes": "Štúdia Zootaxa publikovaná 16. 12. 2026 (DOI 10.11646/zootaxa.5919.2.3); informatívna biospeleologická publikácia o novom troglomorfnnom krabovi z krasových jaskýň, nie wow správa.",
+      "source_url": "https://mapress.com/zt/article/view/zootaxa.5919.2.3",
+      "status": "rss_added",
+      "title": "Nový troglomorfný krab Tiwaripotamon baitulongensis z ostrovných krasových jaskýň vo Vietname"
+    },
+    {
+      "event_key": "dolomity-jaskynny-medved-col-toronn-2026-12",
+      "first_seen": "2026-12-18",
+      "notes": "Zamietnuté pre toto okno: jaskyňu objavili 3. 7. 2026 a provincia Bolzano ju oznámila už v októbri 2026; správy zo 17. 12. 2026 sú neskoré prevzatia, nie nová primárna správa.",
+      "source_url": "https://mountainsforeverybody.com/prehistoric-bear-cave-discovered-on-conturines-in-the-dolomites/",
+      "status": "rejected",
+      "title": "Stovky kostí jaskynných medveďov v novej jaskyni v Dolomitoch"
+    },
+    {
+      "event_key": "dna-steny-jaskyn-escoural-covaron-2026-12",
+      "first_seen": "2026-12-18",
+      "notes": "Zamietnuté pre toto okno: primárna štúdia Nature Communications vyšla 23. 6. 2026 (DOI 10.1038/s41467-026-74234-2); decembrové správy sú neskoré prevzatia.",
+      "source_url": "https://www.mpg.de/26841305/ancient-dna-found-on-cave-walls",
+      "status": "rejected",
+      "title": "Starodávna ľudská DNA na stenách jaskýň Escoural a Covarón"
+    },
+    {
+      "event_key": "platymantis-gutiay-kras-samar-2026-12",
+      "first_seen": "2026-12-18",
+      "notes": "Zamietnuté: nový druh Platymantis gutiay zo 17. 12. 2026 obýva vápencový krasový les na ostrove Samar, nejde o jaskynnú ani podzemnú faunu; pri pochybnosti nezaradiť.",
+      "source_url": "https://doi.org/10.11646/zootaxa.5919.3.1",
+      "status": "rejected",
+      "title": "Nová krasová lesná žaba Platymantis gutiay zo Samaru"
+    },
+    {
+      "event_key": "spanielsko-petroglyfy-jaskyna-2026-12",
+      "first_seen": "2026-12-18",
+      "notes": "Zamietnuté: správa zo 17. 12. 2026 bez identifikovateľného primárneho zdroja, názvu jaskyne a overiteľnej inštitúcie; pri pochybnosti nezaradiť.",
+      "source_url": "https://www.theempiretimes.in/2026/12/hundreds-of-stone-age-carvings.html",
+      "status": "rejected",
+      "title": "Stovky kamenných rytín v španielskej jaskyni"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "borysthenes-yingae-kanida-gama-2026-12",
+      "first_seen": "2026-12-19",
+      "notes": "Štúdia Acta Entomologica Musei Nationalis Pragae publikovaná online 18. 12. 2026 (DOI 10.37520/aemnp.2026.031); informatívna biospeleologická publikácia o druhom jaskynnom druhu rodu Borysthenes, nie wow správa. Dĺžka obrázka v bajtoch nebola z dostupného zdroja overiteľná, enclosure má length 0.",
+      "source_url": "https://www.aemnp.eu/acta-entomologica/volume-66-number-2/2065/the-second-cavernicolous-species-of-borysthenes-planthoppers-and-its-epigean-relatives-from-the-ryukyu-islands-with-taxonomic-notes-on-b-maculatus-hemiptera-fulgoromorpha-cixiidae.html",
+      "status": "rss_added",
+      "title": "Nový jaskynný druh Borysthenes yingae z vápencovej jaskyne Kanida-gama na ostrovoch Rjúkjú"
+    },
+    {
+      "event_key": "molochnyi-kamin-zakarpattia-2026-12",
+      "first_seen": "2026-12-19",
+      "notes": "Zamietnuté pre toto okno: primárna tlačová správa Archeologického ústavu AV ČR v Brne vyšla 10. 11. 2026; správy z 18. 12. 2026 sú neskoré prevzatia, nie nová primárna správa.",
+      "source_url": "https://www.arub.cz/en/ukrainian-czech-archaeological-expedition-to-molocnyj-kamin-cave-in-ukraine/",
+      "status": "rejected",
+      "title": "Stopy pravekých ľudí v jaskyni Molochnyi Kamin na Zakarpattí"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "polna-moc-tribute-loompaland-dvetti-krog-2026-12",
+      "first_seen": "2026-12-20",
+      "notes": "Správa Ghar Parau Foundation z 14. 12. 2026; nový vchod Tribute a prepojenie Loompaland–Dvetti Krog. Vo FreshRSS 13.–20. 12. nenájdené. Informatívne RSS, nie wow. Dĺžka obrázka neoverená, enclosure length 0.",
+      "source_url": "https://gharparau.org.uk/gpf2026a-007/",
+      "status": "rss",
+      "title": "Polna Moč v Slovinsku: nový vchod Tribute a prepojenie Loompaland – Dvetti Krog"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "draby-jaskyna-kamenne-nastroje-400-500-tis-2026-12",
+      "first_seen": "2026-12-20",
+      "notes": "Archeologický príspevok: podľa pravidla z 2026-12-20 nikdy wow, len RSS zahraničie a pondelkový súhrn. Primárna správa Univerzity vo Vroclave z 15. 12. 2026.",
+      "source_url": "https://uwr.edu.pl/przelomowe-odkrycie-w-polsce-to-jedne-z-najstarszych-sladow-ludzi-w-europie-srodkowej/",
+      "status": "rss",
+      "title": "Jaskyňa pri Draby: kamenné nástroje staré 400–500 tisíc rokov"
+    },
+    {
+      "event_key": "sipadanomolgus-turtle-tomb-2026-12",
+      "first_seen": "2026-12-20",
+      "notes": "Zamietnuté: primárna štúdia European Journal of Taxonomy vyšla 20. 10. 2026, decembrové správy sú neskoré prevzatia.",
+      "source_url": "https://doi.org/10.5852/ejt.2026.1109.3340",
+      "status": "rejected",
+      "title": "Sipadanomolgus dissimilis z Turtle Tomb"
+    },
+    {
+      "event_key": "slovenske-jaskyne-vysychanie-2026-12",
+      "first_seen": "2026-12-20",
+      "notes": "Zamietnuté: len sekundárny Polyglot News bez identifikovateľného primárneho zdroja; pôvodná správa sa nenašla.",
+      "source_url": "https://polyglotnews.com/en/article/slovak-caves-face-drying-lakes-declining-ice-cave-status-due-to-drought",
+      "status": "rejected",
+      "title": "Vysychanie slovenských jaskýň"
+    },
+    {
+      "event_key": "krizna-jama-film-expedicia-2026-12",
+      "first_seen": "2026-12-20",
+      "notes": "Zamietnuté: film o príprave expedície bez nového výsledku prepojenia Križna–Nova Križna.",
+      "source_url": "https://www.deeperblue.com/our-biggest-cave-diving-exploration-project-yet-krizna-jama-in-slovenia/",
+      "status": "rejected",
+      "title": "Film o expedícii Križna Jama"
+    }
+  ],
+  "version": 1
+}
