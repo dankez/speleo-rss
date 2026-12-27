@@ -267,6 +267,26 @@
         "Zahraničie",
         "Archeológia"
       ]
+    },
+    {
+      "title": "Dva nové jaskynné štúrniky Pseudochthonius z brazílskeho Tocantinsu",
+      "link": "https://doi.org/10.3390/taxonomy6040081",
+      "guid": "https://doi.org/10.3390/taxonomy6040081",
+      "pubDate": "2026-12-21T12:00:00+01:00",
+      "category": "Biospeleológia",
+      "description": "Štúdia v časopise Taxonomy z 21. decembra 2026 opisuje dva nové druhy štúrnikov viazané na jaskyne v štáte Tocantins na severe Brazílie: Pseudochthonius tukati z jaskyne Gruta de Natividade a Pseudochthonius multivius z oblasti Aurora do Tocantins. Sú to prvé záznamy rodu Pseudochthonius v tomto štáte; počet známych druhov rodu stúpa na 54 vo svete a 33 v Brazílii, ktorá má najviac jaskynných druhov tohto rodu. Autori zároveň upozorňujú, že znaky prispôsobenia podzemiu sa nemusia vyvíjať naraz ani v rovnakej miere.",
+      "source_name": "Taxonomy (MDPI)",
+      "translate_url": "https://www-mdpi-com.translate.goog/2673-6500/6/4/81?_x_tr_sl=auto&_x_tr_tl=sk&_x_tr_hl=sk",
+      "classification": "informative_rss",
+      "image_url": "https://mdpi-res.com/taxonomy/taxonomy-06-00081/article_deploy/html/images/taxonomy-06-00081-g005-550.jpg?1797847963",
+      "image_type": "image/jpeg",
+      "image_length": 0,
+      "image_credit": "Biotop Pseudochthonius tukati: krasový výchoz a vchod jaskyne Natividade, interiér a živý jedinec; obrázok 5 zo štúdie Guimarães a Ferreira, Taxonomy (CC BY)",
+      "region": "world",
+      "tags": [
+        "Zahraničie",
+        "Biospeleológia"
+      ]
     }
   ]
 }

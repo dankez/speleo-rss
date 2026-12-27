@@ -370,6 +370,63 @@
       "source_url": "https://www.deeperblue.com/our-biggest-cave-diving-exploration-project-yet-krizna-jama-in-slovenia/",
       "status": "rejected",
       "title": "Film o expedícii Križna Jama"
+    },
+    {
+      "classification": "informative_rss",
+      "event_key": "pseudochthonius-tukati-multivius-tocantins-2026-12",
+      "first_seen": "2026-12-27",
+      "notes": "Bio príspevok: len RSS zahraničie, nikdy wow. Primárna štúdia Taxonomy 21. 12. 2026; vo FreshRSS (SK/CZ/Zahranicie/Facebook/PL/Bez kategórie) 27. 12. nenájdené, v registri ani blogu nebolo. Dĺžka obrázka neoverená, enclosure length 0.",
+      "source_url": "https://doi.org/10.3390/taxonomy6040081",
+      "status": "rss",
+      "title": "Dva nové jaskynné štúrniky Pseudochthonius z brazílskeho Tocantinsu"
+    },
+    {
+      "event_key": "tennessee-calf-sinkhole-cavern-2026-12",
+      "first_seen": "2026-12-27",
+      "notes": "Zamietnuté: záchrana teľaťa zo závrtu v Dickson County (21. 12., UPI 23. 12.), rozmery ani prieskum údajnej kaverný neoverené; odd-news bez speleologického výsledku. Vo FreshRSS nenájdené.",
+      "source_url": "https://3m2ln74ip4jtntxphke4nlhlwr3q.masaproxy.com/Odd_News/2026/12/23/calf-rescue-sinkhole-cave-system/3791798033938/",
+      "status": "rejected",
+      "title": "Teľa v závrte v Tennessee a údajná neznáma kaverná"
+    },
+    {
+      "event_key": "jama-1-kanjaducah-reka-exploration-2026-07",
+      "first_seen": "2026-12-27",
+      "notes": "Zamietnuté pre toto okno: expedícia Reka Exploration prebehla v júli 2026 (800 m za 2. sifónom, Lipiški rov), decembrový článok je retrospektíva mimo 19.–27. 12. Vo FreshRSS nenájdené.",
+      "source_url": "https://speleonaute.fr/jama-1-v-kanjaducah-reka-exploration-2026/",
+      "status": "rejected",
+      "title": "Jama 1 v Kanjaducah: 800 m za druhým sifónom"
+    },
+    {
+      "event_key": "cyrtodactylus-exantrus-2026-12",
+      "first_seen": "2026-12-27",
+      "notes": "Zamietnuté: nový gekón Cyrtodactylus exantrus (ZooKeys 21. 12. 2026) žije mimo jaskýň v jaskynne pôsobiacom prostredí; hlavnou témou nie je jaskyňa. Vo FreshRSS nenájdené.",
+      "source_url": "https://zookeys.pensoft.net/article/217537",
+      "status": "rejected",
+      "title": "Cyrtodactylus exantrus z Thajska"
+    },
+    {
+      "event_key": "la-garma-magdalenska-obydli-2026-12",
+      "first_seen": "2026-12-27",
+      "notes": "Zamietnuté/duplicita: primárna štúdia PLOS One vyšla 16. 12. 2026, mimo okna; 23. 12. je v zahraničných zdrojoch FreshRSS (Scintilena). Archeológia nikdy wow.",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362403",
+      "status": "rejected",
+      "title": "La Garma: magdalénske obydlie v jaskyni"
+    },
+    {
+      "event_key": "stajerski-jamarji-makedonija-2026-12",
+      "first_seen": "2026-12-27",
+      "notes": "Zamietnuté: správa z 23. 12. 2026 o septembrovej týždňovej expedícii do Severného Macedónska je cestopis bez nového objavu/predĺženia. Vo FreshRSS nenájdené.",
+      "source_url": "https://stajerski-jamarji.com/2026/12/23/jamarska-odprava-v-makedonijo/",
+      "status": "rejected",
+      "title": "Štajerski jamarji: expedícia do Macedónska"
+    },
+    {
+      "event_key": "mattarelli-620m-2026-12",
+      "first_seen": "2026-12-27",
+      "notes": "Duplicita, ignorovať: 618,5 m nových chodieb Grotta dei Mattarelli (19. 12., spolu 9 315 m) je v cudzích zdrojoch FreshRSS (Scintilena 22.–24. 12.) a na blog.sss.sk 24. 12. (Salone di Torrente Frizzante).",
+      "source_url": "https://www.scintilena.com/campo-dei-fiori-la-grotta-mattarelli-supera-i-9-chilometri-di-sviluppo-ora-parlano-gli-esploratori/12/23/",
+      "status": "rejected",
+      "title": "Grotta dei Mattarelli: ďalších 620 m chodieb"
     }
   ],
   "version": 1
